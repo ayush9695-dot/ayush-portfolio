@@ -1,0 +1,1 @@
+AYUSH KUMAR MISHRA — PORTFOLIO\n\nDeploy: Extract ZIP, import folder into Vercel, choose Framework Preset: Other, leave build command blank and deploy.\nPlain HTML/CSS/JS; no build step. Edit index.html and style.css to customize.\nContact form opens the visitor email app with a prefilled message; it does not store or send messages server-side.\n
